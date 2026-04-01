@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="description" content="FunLearn English - Ứng dụng học tiếng Anh vui nhộn cho trẻ em 6-10 tuổi. Học từ vựng, luyện phát âm, chơi quiz với mascot dễ thương!" />
+  <meta name="theme-color" content="#6C63FF" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="FunLearn English" />
+
+  <title>FunLearn English — Học Tiếng Anh Vui</title>
+
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="manifest.json" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div id="app">
+    <!-- Screen: Welcome (mascot selection + name) -->
+    <section id="screen-welcome" class="screen active"></section>
+
+    <!-- Screen: Home (dashboard) -->
+    <section id="screen-home" class="screen"></section>
+
+    <!-- Screen: Topics (topic detail view) -->
+    <section id="screen-topics" class="screen"></section>
+
+    <!-- Screen: Learn (flashcards) -->
+    <section id="screen-learn" class="screen"></section>
+
+    <!-- Screen: Quiz -->
+    <section id="screen-quiz" class="screen"></section>
+
+    <!-- Screen: Profile -->
+    <section id="screen-profile" class="screen"></section>
+
+    <!-- Bottom Navigation -->
+    <nav id="bottom-nav" class="hidden">
+      <button class="nav-item active" data-screen="home" onclick="App.showScreen('home')">
+        <span class="nav-icon">🏠</span>
+        <span class="nav-label" data-i18n="nav_home">Trang chủ</span>
+      </button>
+      <button class="nav-item" data-screen="topics" onclick="App.showScreen('home')">
+        <span class="nav-icon">📚</span>
+        <span class="nav-label" data-i18n="nav_learn">Học</span>
+      </button>
+      <button class="nav-item" data-screen="quiz" onclick="App.showScreen('home')">
+        <span class="nav-icon">📝</span>
+        <span class="nav-label" data-i18n="nav_quiz">Quiz</span>
+      </button>
+      <button class="nav-item" data-screen="profile" onclick="App.showScreen('profile')">
+        <span class="nav-icon">👤</span>
+        <span class="nav-label" data-i18n="nav_profile">Hồ sơ</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Scripts (order matters) -->
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/speech.js"></script>
+  <script src="js/vocabulary.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>

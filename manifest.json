@@ -1,0 +1,26 @@
+{
+  "name": "FunLearn English",
+  "short_name": "FunLearn",
+  "description": "Ứng dụng học tiếng Anh vui nhộn cho trẻ em 6-10 tuổi",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#6C63FF",
+  "theme_color": "#6C63FF",
+  "orientation": "portrait",
+  "lang": "vi",
+  "categories": ["education", "kids"],
+  "icons": [
+    {
+      "src": "assets/images/mascot-robot.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/images/mascot-robot.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
